@@ -47,7 +47,7 @@ didotoken/
 ### 1. 安装依赖
 
 ```bash
-npm install
+npm -g install
 ```
 
 ### 2. 配置环境变量
